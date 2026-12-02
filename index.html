@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ครัวบ้านสวน – สั่งอาหารไทยตามใจคุณ</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></symbol>
+<symbol id="spk" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 010 6M18 6.5a8 8 0 010 11"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="fire" viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 01-10 0c0-2 1-3 2-4 .3 1.5 1 2 2 2 0-3-1-5 1-8z"/></symbol>
+<symbol id="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="bin" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4z"/></symbol>
+<symbol id="wand" viewBox="0 0 24 24"><path d="M4 20L16 8M14 6l4 4M19 3v3M17.5 4.5h3M6 4v2M5 5h2M20 14v2M19 15h2"/></symbol>
+<symbol id="find" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+<symbol id="bowl" viewBox="0 0 24 24"><path d="M3 11h18a9 8 0 01-18 0zM8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4M8 21h8"/></symbol>
+<symbol id="cp" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 00-1-1H5a1 1 0 00-1 1v10a1 1 0 001 1h3"/></symbol>
+</defs></svg>
+<header><div class="wrap">
+<div class="logo"><b><svg class="i"><use href="#bowl"/></svg></b>ครัวบ้านสวน</div>
+<button class="ib" id="snd" aria-label="เปิด/ปิดเสียง"><svg class="i"><use href="#spk"/></svg></button>
+<a class="ib" id="shr" target="_blank" rel="noopener" aria-label="แชร์ทางไลน์"><svg class="i"><use href="#chat"/></svg></a>
+<button class="ib" id="cartb" aria-label="ตะกร้า"><svg class="i"><use href="#cart"/></svg><span id="badge">0</span></button>
+</div></header>
+<main class="wrap">
+<section class="hero"><div>
+<h1>หิวอะไร<span>สั่งได้ตามใจ</span></h1>
+<p>อาหารไทย 10 เมนูเด็ด ปรับเผ็ดได้ เปลี่ยนเนื้อสัตว์ได้ เพิ่มวัตถุดิบเองได้ หรือจะสร้างเมนูตามสั่งของคุณเองก็ได้</p>
+<div class="cta"><a class="btn pri" href="#menu" data-r>สั่งอาหาร</a><button class="btn sec" id="mkb" data-r><svg class="i"><use href="#wand"/></svg>สร้างเมนูเอง</button></div>
+</div>
+<div class="stage"><svg class="ring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="none" stroke="#d8321f" stroke-width=".5" stroke-dasharray="2 3"/><circle cx="50" cy="50" r="42" fill="#faf7f0"/><circle cx="50" cy="2" r="2.2" fill="#f3b61f"/><circle cx="92" cy="60" r="1.6" fill="#1f7a4d"/></svg>
+<img id="hi" alt=""><span class="tag" id="ht"></span></div></section>
+<div class="bar" id="menu"><label class="srch"><svg class="i"><use href="#find"/></svg><input id="q" placeholder="ค้นหาเมนู เช่น กะเพรา ส้มตำ"></label><div class="chips" id="chips"></div></div>
+<div class="grid" id="grid"></div>
+</main>
+<div class="dock" id="dock"><button id="dk"><svg class="i"><use href="#cart"/></svg><span id="dkt"></span></button></div>
+<div class="ov" id="ov"></div><div class="sheet" id="sh"></div><div class="toast" id="ts"></div>
+<script src="script.js"></script></body></html>
